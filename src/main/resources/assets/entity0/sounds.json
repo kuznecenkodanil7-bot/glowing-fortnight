@@ -1,0 +1,15 @@
+{
+  "jumpscare_scream": {
+    "subtitle": "sounds.entity0.jumpscare_scream",
+    "sounds": ["entity0:jumpscare_scream"]
+  },
+  "entity_breathing": {
+    "subtitle": "sounds.entity0.entity_breathing",
+    "sounds": [
+      {
+        "name": "entity0:entity_breathing",
+        "stream": false
+      }
+    ]
+  }
+}

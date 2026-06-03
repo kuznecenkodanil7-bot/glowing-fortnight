@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "entity0",
+  "version": "${version}",
+  "name": "Entity_0",
+  "description": "Creepypasta horror mod: The Watcher, phases, corruption, jumpscares and Dimension_0.",
+  "authors": ["Luis Marcelo", "ChatGPT"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/entity0/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.entity0.Entity0Mod"],
+    "client": ["com.entity0.client.Entity0Client"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*",
+    "midnightlib": "*"
+  }
+}
