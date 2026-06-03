@@ -31,6 +31,9 @@ jobs:
           key: gradle-${{ hashFiles('**/*.gradle*', '**/gradle-wrapper.properties') }}
           restore-keys: gradle-
 
+      - name: Ensure gradlew is executable
+        run: chmod +x gradlew
+
       - name: Build mod
         run: ./gradlew build
 
